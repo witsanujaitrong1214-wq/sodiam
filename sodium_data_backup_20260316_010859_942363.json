@@ -1,0 +1,116 @@
+{
+  "home": {
+    "title": "ตำนานของโซเดียม",
+    "subtitle": "มหากาพย์แห่งเวทมนตร์ ฟันเฟือง และแสงแห่งการค้นคว้า"
+  },
+  "character": {
+    "name": "โซเดียมคลอไรด์ (Sodium Chloride)",
+    "nickname": "โซเดียม",
+    "race": "Rock Gnome",
+    "class": "Wizard",
+    "level": "2",
+    "subclass": "School of Transmutation",
+    "concept": "นักวิทยาศาสตร์สติเฟื่องสายเวทมนตร์",
+    "title": "นักวิจัยแห่งแสงบริสุทธิ์",
+    "hp": "14",
+    "mp": "—",
+    "ac": "15",
+    "speed": "25 ฟุต",
+    "spell_attack": "+5",
+    "spell_save_dc": "13",
+    "str": "8 (-1)",
+    "dex": "14 (+2)",
+    "con": "14 (+2)",
+    "int": "16 (+3)",
+    "wis": "12 (+1)",
+    "cha": "10 (+0)",
+    "concept_details": "มองโลกผ่านสมการ ตัวเลข และสูตรเคมี / ไม่เชื่อเรื่องลี้ลับแบบไร้เหตุผล / ใช้อุปกรณ์ช่างกลและสารเคมีแทนการร่ายเวทแบบทั่วไป",
+    "features": [
+      "Gnome Cunning",
+      "Rock Gnome Tinker"
+    ],
+    "skills": [
+      "Arcana",
+      "Investigation",
+      "Medicine"
+    ],
+    "cantrips": [
+      "Mage Hand",
+      "Poison Spray",
+      "Minor Illusion"
+    ],
+    "prepared_spells": [
+      "Mage Armor",
+      "Grease",
+      "Ray of Sickness",
+      "Detect Magic",
+      "Tasha’s Hideous Laughter"
+    ],
+    "inventory": [
+      "Spellbook",
+      "Alchemist’s Supplies",
+      "Tinker's Tools",
+      "Component Pouch"
+    ],
+    "backstory": "อดีตนักวิจัยผู้เชื่อว่าทุกสิ่งต้องเสื่อมสลายตามกฎเอนโทรปี",
+    "goal": "ตามหาตัวอย่างทางชีวภาพของยูนิคอร์น",
+    "story_summary": "โซเดียมออกเดินทางเพื่อตรวจสอบว่าความศักดิ์สิทธิ์ของยูนิคอร์นสามารถอธิบายผ่านวิทยาศาสตร์ได้จริงหรือไม่",
+    "portrait_data": ""
+  },
+  "friends": [],
+  "pets": [],
+  "comments": [],
+  "contact_messages": [],
+  "theme": {
+    "site_title": "Grand Character Codex & Public Wiki",
+    "hero_subtitle": "หน้าแรกนี้เป็นหน้าสรุปและแสดงผลรวมของข้อมูลทั้งหมด",
+    "background_image": "",
+    "panel_background_image": "",
+    "logo_image": "",
+    "admin_extra_image": "",
+    "bg_gradient_start": "#07111d",
+    "bg_gradient_mid": "#102448",
+    "bg_gradient_end": "#0c1f39",
+    "accent_primary": "#f2d590",
+    "accent_secondary": "#ff8cd0",
+    "accent_tertiary": "#845dff",
+    "text_main": "#f5f8ff",
+    "show_story_summary": true,
+    "show_timeline": true,
+    "show_friends": true,
+    "show_pets": true,
+    "show_inventory": true,
+    "show_spells": true,
+    "show_skills": true,
+    "show_goal": true,
+    "show_title_card": true,
+    "show_gallery": true,
+    "rarity_label": "Legendary Archivist",
+    "opening_quote": "ทุกบันทึกคือเศษเสี้ยวของชีวิต และทุกชีวิตสมควรถูกจดจำอย่างงดงาม"
+  },
+  "site_settings": {
+    "active_companion": "",
+    "public_edit_enabled": true,
+    "public_allow_portrait_upload": true,
+    "public_allow_friend_edit": true,
+    "public_allow_pet_edit": true,
+    "admin_password": "SodiumAdmin#2026",
+    "admin_recovery_code": "SodiumRecovery#2026"
+  },
+  "logs": [
+    {
+      "title": "บทที่ 1: ชัยชนะและควันปืน",
+      "date": "บันทึกล่าสุด",
+      "content": "การต่อสู้กับมอนสเตอร์ตัวนั้นจบลงแล้ว",
+      "image": ""
+    }
+  ],
+  "free_notes": "พื้นที่สำหรับบันทึกอิสระ",
+  "chat_history": [
+    {
+      "role": "system",
+      "message": "ยินดีต้อนรับสู่สมุดบันทึกของโซเดียม"
+    }
+  ],
+  "updated_at": "2026-03-16 01:06:37"
+}
